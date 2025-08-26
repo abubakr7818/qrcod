@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>QR Code Generators</h2>
+        <input type="text" id="qrText" placeholder="url or text">
+
+        <button id="generateBtn">QR Code yaratish</button>
+
+        <div id="qrcode"></div>
+
+        <div class="colors">
+            <label>
+             
+                <input type="color" id="qrColor" value="#000000">
+            </label>
+            <label>
+             
+                <input type="color" id="qrBgColor" value="#ffffff">
+            </label>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
